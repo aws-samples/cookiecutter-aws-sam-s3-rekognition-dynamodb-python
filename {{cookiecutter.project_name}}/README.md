@@ -16,7 +16,7 @@ Here is a brief overview of what we have generated for you.
 
 ## Requirements
 * AWS CLI
-* [Python 3.6 installed](https://www.python.org/downloads/)
+* [Python 3.13 installed](https://www.python.org/downloads/)
 * [Docker installed](https://www.docker.com/community-edition)
 * [Python Virtual Environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/)
 
